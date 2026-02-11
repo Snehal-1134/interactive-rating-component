@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Overpass", sans-serif;
+}
+
+body {
+  background-color: hsl(216, 12%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: radial-gradient(
+    circle at top,
+    hsl(213, 19%, 22%),
+    hsl(213, 19%, 18%)
+  );
+  padding: 2rem;
+  border-radius: 20px;
+  max-width: 380px;
+  width: 90%;
+}
+
+/* Icon */
+.icon {
+  background-color: hsl(213, 19%, 24%);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+p {
+  color: hsl(217, 12%, 63%);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.ratings {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.8rem;
+}
+
+.rating-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  background-color: hsl(213, 19%, 24%);
+  color: hsl(217, 12%, 63%);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rating-btn:hover {
+  background-color: hsl(25, 97%, 53%);
+  color: white;
+}
+
+.rating-btn.active {
+  background-color: hsl(217, 12%, 63%);
+  color: white;
+}
+
+#submit {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background-color: hsl(25, 97%, 53%);
+  color: white;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#submit:hover {
+  background-color: white;
+  color: hsl(25, 97%, 53%);
+}
+
+.thank-you-state {
+  text-align: center;
+}
+
+.thank-you-state img {
+  display: block;
+  margin: 0 auto 1.5rem auto;
+}
+
+.selected-rating {
+  display: inline-block;
+  background-color: hsl(213, 19%, 24%);
+  color: hsl(25, 97%, 53%);
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.hidden {
+  display: none;
+}
